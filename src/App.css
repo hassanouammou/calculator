@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+  font-size: 1.05rem;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+#root {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#calculator {
+  padding: 5px;
+  width: 250px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  background-color: #051937;
+  border: 2px solid #051937;
+  border-radius: 5px;
+  gap: 5px;
+  & #display {
+    padding: 10px 5px;
+    height: 30%;
+    background-color: #fff;
+    color: #000;
+    align-content: center;
+  }
+  & button {
+    padding: 5px 10px;  
+    border: none;
+    border-radius: 5px;
+  } 
+}
+
+#calculator #buttons {
+  flex-grow: 1;
+  display: grid;
+  grid-template-areas: 
+    "clear clear divide multiply"
+    "seven eight nine subtract"
+    "four five six add"
+    "one two three equals"
+    "zero zero decimal equals"
+   ;
+  gap: 5px;
+}
+
+#buttons #clear {
+  grid-area: clear;
+}
+#buttons #divide {
+  grid-area: divide;
+}
+#buttons #multiply {
+  grid-area: multiply;
+}
+#buttons #nine {
+  grid-area: nine;
+}
+#buttons #eight {
+  grid-area: eight;
+}
+#buttons #seven {
+  grid-area: seven;
+}
+#buttons #subtract {
+  grid-area: subtract;
+}
+#buttons #six {
+  grid-area: six;
+}
+#buttons #five {
+  grid-area: five;
+}
+#buttons #four {
+  grid-area: four;
+}
+#buttons #add {
+  grid-area: add;
+}
+#buttons #one {
+  grid-area: one;
+}
+#buttons #two {
+  grid-area: two;
+}
+#buttons #three {
+  grid-area: three;
+}
+#buttons #decimal {
+  grid-area: decimal;
+}
+#buttons #equals {
+  grid-area: equals;
+}
+#buttons #zero {
+  grid-area: zero;
+}
